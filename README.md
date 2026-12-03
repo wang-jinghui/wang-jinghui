@@ -2,7 +2,14 @@
 
 I like to train some fun models。
  
-
+|             竞赛              |  排名  |      |
+| :---------------------------: | :----: | ---- |
+|       2018 易观算法大赛       | top  2 |      |
+|   2019 IKCEST国际大数据竞赛   | top 10 |      |
+| 2020 四川省数字创新大赛算法赛 | top  3 |      |
+|       2021 讯飞算法大赛       | top  3 |      |
+|   2022 RLChina智能体挑战赛    | top 15 |      |
+|       2023 讯飞算法大赛       | top  1 |      |
 <!--
 **wang-jinghui/wang-jinghui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
